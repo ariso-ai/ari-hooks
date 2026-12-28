@@ -9,12 +9,12 @@ it.
 ## Install
 
 ```bash
-npm install -g ari-hooks
+npm install -g @ariso-ai/ari-hooks
 ```
 
 ## Use
 
-In any project folder where you use Claude Code:
+In any project folder where you use Claude Code or Codex:
 
 ```bash
 ari-hooks install
